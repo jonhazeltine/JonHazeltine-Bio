@@ -197,7 +197,7 @@
       'URL;TYPE=Real Estate:https://grandrapids.realestate',
       'URL;TYPE=Church:https://thechurchmap.com',
       'URL;TYPE=Mortgage:https://branches.guildmortgage.com/mi/ada/jon-hazeltine-539-umjh.html',
-      'URL;TYPE=Calendly:https://calendly.com/jonhazeltine/quickconnect',
+      'URL;TYPE=Booking:https://book.jonhazeltine.com/jon/quickconnect',
       'NOTE:Entrepreneur. Real Estate Professional. Mortgage Broker (NMLS: 2574218). Coach. Church Leader. Based in Grand Rapids\\, MI.',
       'ADR;TYPE=WORK:;;Grand Rapids;MI;;US',
       'END:VCARD',
